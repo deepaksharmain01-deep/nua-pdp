@@ -1,0 +1,31 @@
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brand {
+  font-size: 14px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+
+  .price {
+    font-size: 22px;
+  }
+}
